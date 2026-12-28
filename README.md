@@ -43,6 +43,11 @@
 
 百科摘要与图片版权归原作者/平台所有；应用只做摘录展示并始终提供原文链接。国家资料仅作概览，人口为世界银行最新可得年份，可能与最新官方数字有差异。港澳台按中国省级区域呈现：五星红旗、地区概览、台湾用「省会」、港澳不设首都字段；百度百科查询台湾时优先使用「台湾省」词条。
 
+## 许可证
+
+- 应用代码：**MIT**（[LICENSE](LICENSE)）。
+- 内置图标、繁简映射、国家离线数据等第三方资源的许可证与署名见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)（含 Apache-2.0、ODbL-1.0、Unicode License v3 副本）。
+
 ## 构建
 
 需要 JDK 17（`javac -source 8 -target 8`）、Android SDK Build-Tools 34、Android Platform 29 的 `android.jar`、`zip`，以及本地签名密钥。仓库不包含 SDK 与密钥。详见 [BUILDING.md](BUILDING.md)。
