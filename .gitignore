@@ -1,0 +1,31 @@
+# 本地环境与签名（绝不提交）
+.env
+keystore/*.jks
+keystore/*.p12
+*.keystore
+*.jks
+local.properties
+
+# 构建产物
+build/
+*.apk
+*.idsig
+*.sha256
+*.class
+*.dex
+
+# 缓存与生成物
+tools/.cache/
+__pycache__/
+*.pyc
+docs/screenshots/
+atlas-debug.log
+atlas-debug.flag
+atlas-shot.flag
+
+# 编辑器与系统文件
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">经纬志</string>
+    <string name="app_tagline">从 IP 出发，读懂你所在的地方</string>
+</resources>
